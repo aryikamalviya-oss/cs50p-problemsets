@@ -3,7 +3,7 @@
 Solutions to Harvard's CS50 Introduction to Programming with Python.
 
 ## About me
-First year EXTC + IIT Madras BS in Electronic Systems Student. 
+First year B.Tech in EXTC + BS in Electronic Systems Student. 
 Currently learning Python, working toward embedded systems and telecom.
 
 ## What's in here
